@@ -1,0 +1,9 @@
+order_id,customer_id,product,quantity,price,order_date,status
+1001,1,Widget A,2,19.99,2022-03-01,shipped
+1002,2,Widget B,1,29.99,2022-03-02,cancelled
+1003,1,Widget C,5,9.99,2022-03-05,shipped
+1004,3,Widget A,1,19.99,2022-03-07,processing
+1005,4,Widget D,3,49.99,2022-03-10,shipped
+1006,5,Widget B,2,29.99,2022-03-15,returned
+1007,2,Widget A,4,19.99,2022-03-20,shipped
+1008,3,Widget D,1,49.99,2022-03-22,shipped
